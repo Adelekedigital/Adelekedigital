@@ -2,7 +2,7 @@
 
 **Product engineer. I build products that put people and communities first.**
 
-I work at the intersection of product management and engineering: I talk to users, read the data, and code the fix. My "why" is simple: build products that give people access to opportunities.
+I work at the intersection of product management and engineering, turning what I learn from users and data into products people use. My "why" is simple: build products that give people access to opportunities.
 
 #### What I'm building
 
