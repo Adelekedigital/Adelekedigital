@@ -52,13 +52,16 @@ Migrated a live B2B product off a low-code platform onto FastAPI and Next.js, al
 **[Chimr](https://chimr.co)** · *Founder, in stealth*\
 AI for local businesses. More soon.
 
-#### Product impact
+#### Product & research impact
 
-- Moved EduFurther's **1,300+ users, 1,235+ bookings and 789 profile images** off the low-code platform with zero downtime and zero data loss, verified by 21 of 21 reconciliation checks.
-- Raised EduFurther's onboarding completion from **30% to 80%** through user interviews and PostHog funnel analysis.
-- **JobMap:** automated VMS-to-ATS staffing pipelines across **150+ healthcare facilities**, cutting job data-entry errors from 10% to under 1%, scaling daily postings **12x** (20 to 250+) and saving **$40K a year**.
-- Led a Stripe payments integration on a non-fintech platform that brought in over **$50,000** in donations.
-- Grew a student startup in Nigeria to over **₦5 million** in revenue.
+**EduFurther**
+- Migrated **1,300+ users, 1,235+ bookings and 789 profile images** off the low-code platform with zero downtime and zero data loss, verified by **21 of 21** reconciliation checks.
+- Raised onboarding completion from **30% to 80%** through user interviews and PostHog funnel analysis.
+- Ran the research agent in shadow mode on **101 live scholarship candidates**: adding web search raised how often it found the official source from **25.7% to 65.3%**.
+
+**JobMap & earlier**
+- Automated VMS-to-ATS staffing pipelines across **150+ healthcare facilities**, cutting job data-entry errors from **10% to under 1%**, scaling daily postings **12x** (20 to 250+) and saving **$40K a year**.
+- Led a Stripe payments integration on a non-fintech platform that brought in over **$50,000** in donations, and grew a student startup in Nigeria to over **₦5 million** in revenue.
 
 #### Open source
 
