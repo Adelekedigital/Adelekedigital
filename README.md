@@ -47,7 +47,26 @@ Connects African and first-generation students applying to graduate school abroa
 </details>
 
 **SlateUp** · *Product Engineer, Backend & AI*\
-Migrated a live B2B product off a low-code platform onto FastAPI and Next.js, alongside an AI recruiter and worker–job matching.
+Migrated a live B2B staffing product off a low-code platform onto FastAPI and Next.js, alongside worker–job matching, an AI support agent and two-way SMS.
+
+<details>
+<summary><b>How it's built</b></summary>
+
+- **Migration**: led the move off the low-code platform, with the core pipelines built in four weeks. 40,000+ records (6,300+ candidates, 21,000+ work histories, 6,000+ applications) moved through 35 import and backfill pipelines, with a reversible per-record cutover that kept the platform live throughout.
+- **Worker communication**: shipped two-way SMS and a worker support inbox to production.
+- **Reliability**: fixed a connection-pool deadlock under peak load; the next peak ran 11,298 requests with zero pool errors.
+
+470+ merged PRs · 130+ database migrations
+
+</details>
+
+<details>
+<summary><b>Research in practice</b></summary>
+
+- **Testing whether a score means anything.** Co-led a matching study: high-confidence matches were applied to about 22× as often as low-confidence ones. We then shipped a confidence floor: 608 matches on the first run, none below it.
+- **Evaluating a support agent before trusting it.** Built the evaluation for SlateUp's support agent: OpenAI vs. Gemini benchmarks, a daily conversation simulator, and code checks that every quote it acts on is the person's own words.
+
+</details>
 
 **[Chimr](https://chimr.co)** · *Founder, in stealth*\
 AI for local businesses. More soon.
@@ -58,6 +77,11 @@ AI for local businesses. More soon.
 - Migrated **1,300+ users, 1,235+ bookings and 789 profile images** off the low-code platform with zero downtime and zero data loss, verified by **21 of 21** reconciliation checks.
 - Raised onboarding completion from **30% to 80%** through user interviews and PostHog funnel analysis.
 - Ran the research agent in shadow mode on **101 live scholarship candidates**: adding web search raised how often it found the official source from **25.7% to 65.3%**.
+
+**SlateUp**
+- Led the migration off a low-code platform in **four weeks**: **40,000+ records** through **35 pipelines**, with a reversible per-record cutover that kept the platform live.
+- Co-led a matching study showing the confidence score separated application rates **~22×**, then shipped a confidence floor: **608 matches** on the first run, **none below it**.
+- Fixed a connection-pool deadlock under peak load; the next peak ran **11,298 requests with zero pool errors**.
 
 **JobMap & earlier**
 - Automated VMS-to-ATS staffing pipelines across **150+ healthcare facilities**, cutting job data-entry errors from **10% to under 1%**, scaling daily postings **12x** (20 to 250+) and saving **$40K a year**.
