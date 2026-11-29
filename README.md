@@ -18,17 +18,47 @@ I work at the intersection of product management and engineering, turning what I
 
 #### What I'm building
 
-- **[EduFurther](https://edufurther.org)** (co-founder): connects African students applying to graduate school abroad with mentors worldwide, and helps them find scholarships they can trust. Five services with clear boundaries: a core API, a web app, a Scholarship Finder, a shared AI router and an evidence-gathering agent. *The agent proposes; it never decides.*
-  [Core API](https://github.com/Edufurtherhq/edufurtherbe) · [Web app](https://github.com/Edufurtherhq/edufurther-app) · [Scholarship Finder](https://github.com/Edufurtherhq/edufurthersf-fe) · [AI router](https://github.com/Edufurtherhq/edufurtherai-be)
-- **JobMap** (private): multi-tenant automation that moves job orders from vendor management systems into applicant tracking systems for healthcare staffing agencies.
-- **[Content-Engine-Map](https://github.com/Adelekedigital/Content-Engine-Map)**: agentic workflows that research, summarise and publish social media content for small businesses.
+**[EduFurther](https://edufurther.org)** · *Co-founder & Lead Engineer*\
+Connects African and first-generation students applying to graduate school abroad with mentors worldwide and scholarships they can trust. I rebuilt it from a low-code prototype into production services: **1,300+ users, 1,235+ mentorship bookings**.\
+[Core API](https://github.com/Edufurtherhq/edufurtherbe) · [Web app](https://github.com/Edufurtherhq/edufurther-app) · [Scholarship Finder](https://scholarships.edufurther.org) · [AI Router](https://github.com/Edufurtherhq/edufurtherai-be)
+
+<details>
+<summary><b>How it's built</b></summary>
+
+- **Core API** (FastAPI, PostgreSQL): booking, sessions, mentor matching, messaging, credits, admin and analytics across 185 endpoints.
+- **Web app** (Next.js, React): mentee, mentor and admin experiences, with a page-weight budget enforced in CI.
+- **Scholarship Finder**: anonymous search with no account and no personal data. 99 verified scholarships from 63 providers in 13 countries, each checked against the provider's own page.
+- **AI Router**: one gateway for every model call: 9 tasks across 3 products, with per-task model choice, signed service tokens, limits and metadata-only telemetry.
+- **Research agent** (LangGraph): gathers evidence for scholarship records and proposes changes for a person to approve. *It proposes; it never decides.*
+- **Credits ladder**: mentees earn credits by onboarding, attending a session and inviting a peer, backed by push notifications, emails and quiet-member alerts.
+
+~2,700 commits · 1,337 merged PRs · ~12,900 automated tests · 129 migrations · 32 architecture decision records
+
+</details>
+
+<details>
+<summary><b>Research in practice</b></summary>
+
+- **Evaluating an AI agent before trusting it.** Ran the research agent in shadow mode on 101 live scholarship candidates. Adding web search raised how often it found the official source from 25.7% to 65.3%, and nothing was written without review.
+- **Auditing coverage with synthetic users.** Tested scholarship matching with 50 synthetic student profiles. Missing field metadata in 72 of 99 records led me to redesign the taxonomy and verification pipeline.
+- **Questioning a metric before building on it.** The legacy "mentor absent" rate was inflated: sessions on mentors' own video links showed 59% absent vs ~18% on platform links. I moved attendance to measured video presence before building any reliability score on it.
+- **Privacy by design.** Link visits and shares are counted with a random key deleted after each day. No user id, IP address or user agent is stored.
+
+</details>
+
+**SlateUp** · *Software Engineer, Backend & AI*\
+Moving a live B2B product off a low-code platform onto FastAPI and Next.js, alongside an AI recruiter and worker–job matching.
+
+**[Chimr](https://chimr.co)** · *Founder, in stealth*\
+AI for local businesses. More soon.
 
 #### Product impact
 
-- Raised EduFurther's onboarding completion from 30% to 80% through user interviews and PostHog analysis.
-- Led a Stripe payments integration on a non-fintech platform that brought in over $50,000 in donations.
-- Shipped 12+ quality-of-life features, including session tracking for mentor analytics.
-- Grew a student startup in Nigeria to over ₦5 million in revenue.
+- Moved EduFurther's **1,300+ users, 1,235+ bookings and 789 profile images** off the low-code platform with zero downtime and zero data loss, verified by 21 of 21 reconciliation checks.
+- Raised EduFurther's onboarding completion from **30% to 80%** through user interviews and PostHog funnel analysis.
+- **JobMap:** automated VMS-to-ATS staffing pipelines across **150+ healthcare facilities**, cutting job data-entry errors from 10% to under 1%, scaling daily postings **12x** (20 to 250+) and saving **$40K a year**.
+- Led a Stripe payments integration on a non-fintech platform that brought in over **$50,000** in donations.
+- Grew a student startup in Nigeria to over **₦5 million** in revenue.
 
 #### Open source
 
@@ -36,9 +66,13 @@ I work at the intersection of product management and engineering, turning what I
 
 #### Stack
 
-**Build:** Python · FastAPI · TypeScript · Next.js · PostgreSQL · LiteLLM · Langfuse
+**Build:** Python · FastAPI · SQLAlchemy · PostgreSQL · TypeScript · Next.js · React · Playwright
 
-**Product:** PostHog · Mixpanel · Figma · Linear
+**AI:** LiteLLM · LangGraph · Langfuse · OpenAI · Gemini · pgvector · Weaviate
+
+**Infra:** Vercel · Railway · GitHub Actions · QStash · Redis · Sentry
+
+**Product & research:** PostHog · Mixpanel · SPSS · Figma · Linear
 
 #### Get in touch
 
