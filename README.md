@@ -4,6 +4,18 @@
 
 I work at the intersection of product management and engineering, turning what I learn from users and data into products people use. My "why" is simple: build products that give people access to opportunities.
 
+#### Research interests
+
+- **Human–Computer Interaction (HCI).** Interactive systems, user experience design, and how people work with technology.
+  - AI guidance that widens access to education for first-generation and African graduate applicants
+  - Trustworthy AI: when an AI should propose and a person should decide
+- **Computational Social Science.** Proposing and testing social theories with data and computation.
+  - Mentorship networks and access to opportunity
+  - Technology and local economies: how small businesses compete online
+- **Privacy and Information Economics.** How personal information is exposed, managed and valued.
+  - Information asymmetry in graduate admissions and scholarship funding
+  - Privacy-preserving design, such as search that needs no personal data
+
 #### What I'm building
 
 - **[EduFurther](https://edufurther.org)** (co-founder): connects African students applying to graduate school abroad with mentors worldwide, and helps them find scholarships they can trust. Five services with clear boundaries: a core API, a web app, a Scholarship Finder, a shared AI router and an evidence-gathering agent. *The agent proposes; it never decides.*
