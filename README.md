@@ -19,7 +19,7 @@ I work at the intersection of product management and engineering, turning what I
 #### What I'm building
 
 - **[EduFurther](https://edufurther.org)** (co-founder): connects African students applying to graduate school abroad with mentors worldwide, and helps them find scholarships they can trust. Five services with clear boundaries: a core API, a web app, a Scholarship Finder, a shared AI router and an evidence-gathering agent. *The agent proposes; it never decides.*
-  [Core API](https://github.com/Adelekedigital/edufurtherbe) · [Web app](https://github.com/Adelekedigital/edufurther-app) · [Scholarship Finder](https://github.com/Adelekedigital/edufurthersf-fe) · [AI router](https://github.com/Adelekedigital/edufurtherai-be)
+  [Core API](https://github.com/Edufurtherhq/edufurtherbe) · [Web app](https://github.com/Edufurtherhq/edufurther-app) · [Scholarship Finder](https://github.com/Edufurtherhq/edufurthersf-fe) · [AI router](https://github.com/Edufurtherhq/edufurtherai-be)
 - **JobMap** (private): multi-tenant automation that moves job orders from vendor management systems into applicant tracking systems for healthcare staffing agencies.
 - **[Content-Engine-Map](https://github.com/Adelekedigital/Content-Engine-Map)**: agentic workflows that research, summarise and publish social media content for small businesses.
 
