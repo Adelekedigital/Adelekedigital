@@ -1,8 +1,8 @@
 ### Hi, I'm Ibrahim 👋
 
-**Product engineer. I build products that put people and communities first.**
+**Product Engineer · Socio-Technical Research.** I build products that put people and communities first.
 
-I work at the intersection of product management and engineering, turning what I learn from users and data into products people use. My "why" is simple: build products that give people access to opportunities.
+I work at the intersection of product management, software engineering, and human-centered research, turning what I learn from users and data into systems people rely on. My "why" is simple: build technology that widens access to opportunities.
 
 #### Research interests
 
