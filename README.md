@@ -47,7 +47,7 @@ Connects African and first-generation students applying to graduate school abroa
 </details>
 
 **SlateUp** · *Product Engineer, Backend & AI*\
-Moving a live B2B product off a low-code platform onto FastAPI and Next.js, alongside an AI recruiter and worker–job matching.
+Migrated a live B2B product off a low-code platform onto FastAPI and Next.js, alongside an AI recruiter and worker–job matching.
 
 **[Chimr](https://chimr.co)** · *Founder, in stealth*\
 AI for local businesses. More soon.
